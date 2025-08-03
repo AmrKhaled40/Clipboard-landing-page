@@ -1,0 +1,233 @@
+body{
+    margin: 0;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+
+p{
+    font-size: 18px;
+    color: hsl(201, 11%, 66%);
+}
+
+h1{
+    color: hsl(210, 10%, 33%);
+}
+
+a{
+    color: hsl(210, 10%, 33%);
+    text-decoration: none;
+}
+/* header */
+header{
+    text-align: center;
+    background-image: url(images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header img{
+    margin-top: 5em;
+}
+
+.Download{
+    display: flex;
+    justify-content: center;    
+}
+
+div button{
+    border: none;
+    border-radius: 30px;
+    padding: 15px 40px;
+    margin: 0 10px;
+    font-weight: 500;
+    color: white;
+    font-size: 18px;
+    transition: 400ms;
+}
+
+.mac{
+    background-color: hsl(233, 100%, 69%);
+}
+
+.ios{
+    background-color: hsl(171, 66%, 44%);
+}
+
+button:hover{
+    opacity: .5;
+    cursor: pointer;
+}
+
+/* Section */
+section{
+    margin-top: 9em;
+    text-align: center;
+}
+
+.keep{
+    display: flex;
+    justify-content: flex-start;
+    gap: 4em;
+    flex-wrap: wrap;
+    margin-top: 3.2em;
+}
+
+.write{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.write div{
+    text-align: left;
+}
+
+/* Main  */
+main{
+    margin-top: 15em;
+    text-align: center;
+}
+
+main img{
+    margin-top: 8em;
+}
+
+/* Aside */ 
+aside{
+    text-align: center;
+}
+
+.side{
+    margin-top: 7em;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+/* logos */
+
+.logos{
+    margin-top: 8em;
+    display: flex;
+    justify-content:space-evenly ;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Finals */
+.final{
+    margin-top: 10em;
+    text-align: center;
+}
+
+nav{
+    margin-top: 8em;
+    background-color: hsl(201deg 22.25% 86.63%);
+    min-height: 8em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35em;
+    flex-wrap: wrap;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    flex-wrap: wrap;
+}
+
+.logo{
+    margin-right: 50px;
+}
+
+.w1{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 1em 3em;
+    max-height: 5em;
+    transition: 400ms;
+}
+
+.w1 a:hover{
+    color: hsl(171, 66%, 44%);
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.2em;
+}
+
+.left path{
+    transition: 400ms;
+}
+
+.left path:hover{
+    fill: hsl(171, 66%, 44%);
+    fill-rule: evenodd;
+    cursor: pointer;
+}
+
+@media (max-width: 767px){
+    header{
+    background-image: url(images/bg-header-mobile.png);
+    }
+
+    .Download{
+    flex-direction: column;    
+    align-items: center;
+    gap: .7em;
+    }
+
+    .ss{
+        width: 22em;
+    }
+
+    .keep{
+        justify-content: center;
+    }
+
+    .write div{
+        text-align: center;
+    }
+
+    .logos{
+        flex-direction: column;
+        gap: 3.2em;
+    }
+
+    .side {
+        gap: 3em;
+    }
+
+    .w1{
+        max-height: 11em;
+        align-items: center;
+    }
+
+    nav{
+        gap: 2em;
+        flex-direction: column;
+    }
+
+    .right{
+        flex-direction: column;
+        gap: .7em;
+    }
+
+    .logo{
+        text-align: center;
+        margin-right: 0px;
+        margin-top: 1em;
+    }
+
+    .left{
+        gap: 2.5em;
+        margin-bottom: 2.4em;
+    }
+}
